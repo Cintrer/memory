@@ -1,0 +1,10 @@
+body { font-family: Arial, sans-serif; background: #1a1a1a; color: white; text-align: center; }
+#grid { display: grid; gap: 8px; margin: 20px auto; width: fit-content; }
+.card { 
+    width: 50px; height: 50px; background: #333; border: 1px solid #555;
+    cursor: pointer; display: flex; align-items: center; justify-content: center; font-weight: bold;
+}
+.flipped { background: #eee; color: #333; }
+.matched { opacity: 0.3; cursor: default; }
+button { padding: 10px; margin: 10px; cursor: pointer; background: #444; color: white; border: none; }
+button:hover { background: #666; }
